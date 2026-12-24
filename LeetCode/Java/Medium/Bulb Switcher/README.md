@@ -1,6 +1,6 @@
 # 📝 Bulb Switcher (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/bulb-switcher/?envType=daily-question&envId=2026-12-24)
+🔗 [Problem Link](https://leetcode.com/problems/bulb-switcher)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
